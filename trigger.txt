@@ -8,3 +8,4 @@ diagnostic push with connection watcher running
 diagnostic push with full request logging proxy
 capturing raw body for HMAC verification debug
 fresh endpoint and secret, HMAC confirmed matching locally
+fast retry, immediately after tunnel refresh
