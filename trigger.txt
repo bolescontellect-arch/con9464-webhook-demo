@@ -10,3 +10,4 @@ capturing raw body for HMAC verification debug
 fresh endpoint and secret, HMAC confirmed matching locally
 fast retry, immediately after tunnel refresh
 root cause fixed: receiver was defaulting to localhost mongo, now pointed at real cluster
+dispatcher db-name fix applied too, final real run
