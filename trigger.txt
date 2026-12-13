@@ -6,3 +6,4 @@ final retry, stable tunnel confirmed
 random-subdomain tunnel, more stable than custom localtunnel subdomains
 diagnostic push with connection watcher running
 diagnostic push with full request logging proxy
+capturing raw body for HMAC verification debug
