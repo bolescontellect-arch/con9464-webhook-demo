@@ -4,3 +4,4 @@ CON-9464 per-vendor real webhook run 2026-12-13
 retry after laptop reboot, receiver/dispatcher/tunnel back up
 final retry, stable tunnel confirmed
 random-subdomain tunnel, more stable than custom localtunnel subdomains
+diagnostic push with connection watcher running
