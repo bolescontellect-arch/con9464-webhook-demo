@@ -24,5 +24,6 @@ test push 8
 test push 9
 test push 10
 test push 11
+test push 12
 
 con9464 email-step real run, tenant-uuid fix, 2026-12-14
